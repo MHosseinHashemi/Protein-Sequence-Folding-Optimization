@@ -2,7 +2,6 @@
 # Optimizing Protein Sequence Folding in a 3D Lattice
 
 ---
-
 ### Objective
 This project explores **protein sequence folding** using the **Hydrophobic–Polar (HP) model** on a **3D lattice structure**. The primary objective is to apply a **Genetic Algorithm (GA)** to optimize folding pathways and achieve minimal energy conformations.  
 
